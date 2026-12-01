@@ -82,6 +82,17 @@
   .card .photo img { width:100%; height:100%; object-fit:cover; transition:transform .6s ease; }
   .card:hover .photo img { transform:scale(1.05); }
 
+
+  /* Service detail lists */
+  details summary { color:var(--accent); font-weight:700; cursor:pointer; list-style:none; margin-top:14px; font-size:.95rem; }
+  details summary::-webkit-details-marker { display:none; }
+  .svc-list { list-style:none; margin-top:12px; display:grid; gap:8px; }
+  .svc-list li { color:var(--muted); font-size:.95rem; padding-left:15px; position:relative; }
+  .svc-list li::before { content:""; position:absolute; left:0; top:.62em; width:6px; height:6px; border-radius:2px; background:var(--accent); }
+  .svc-list li.sub { margin-left:18px; }
+  .svc-list li.svc-h { color:var(--ink); font-weight:700; letter-spacing:.07em; text-transform:uppercase; font-size:.8rem; padding-left:0; margin-top:6px; }
+  .svc-list li.svc-h::before { display:none; }
+
   /* Border strip */
   .border-strip { background:linear-gradient(150deg,#16222f,#0d1319 70%); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
   .border-flex { display:grid; grid-template-columns:1.05fr .95fr; gap:34px; align-items:center; }
@@ -207,17 +218,58 @@
      data-en="Comprehensive solutions tailored to each client's specific foreign-trade, logistics and transportation needs.">Soluciones integrales a las necesidades específicas de cada cliente en materia de comercio exterior, logística y transporte.</p>
   <div class="grid grid-2x2">
     <div class="card reveal"><div class="photo"><img src="assets/transporte.jpg" alt="Flota de camiones de Lever Group" loading="lazy"></div><h3 data-es="Transporte" data-en="Transportation">Transporte</h3>
-      <p data-es="Carga terrestre entre México, Estados Unidos y Canadá, con monitoreo satelital 24/7 y soporte mecánico las 24 horas, los 7 días."
-         data-en="Ground freight between Mexico, the United States and Canada, with 24/7 satellite monitoring and 24/7 mechanical support.">Carga terrestre entre México, Estados Unidos y Canadá, con monitoreo satelital 24/7 y soporte mecánico las 24 horas, los 7 días.</p></div>
-    <div class="card reveal"><div class="photo"><img src="assets/almacen.jpg" alt="Interior del almacén con montacargas y racks" loading="lazy"></div><h3 data-es="Almacén" data-en="Warehousing">Almacén</h3>
-      <p data-es="Soluciones de almacenamiento para el manejo y la conservación óptima de sus mercancías: eficiencia, seguridad y flexibilidad de horario."
-         data-en="Warehousing solutions for optimal handling and preservation of your goods: efficiency, security and flexible hours.">Soluciones de almacenamiento para el manejo y la conservación óptima de sus mercancías: eficiencia, seguridad y flexibilidad de horario.</p></div>
-    <div class="card reveal"><div class="photo"><img src="assets/comercio.jpg" alt="Andenes de carga y descarga" loading="lazy"></div><h3 data-es="Comercio exterior" data-en="Foreign trade">Comercio exterior</h3>
-      <p data-es="Cruce fronterizo los 365 días del año y acompañamiento en los trámites de importación y exportación."
-         data-en="Border crossing 365 days a year, with support for import and export procedures.">Cruce fronterizo los 365 días del año y acompañamiento en los trámites de importación y exportación.</p></div>
+      <p data-es="Importación / exportación door to door desde Monterrey, MX a cualquier destino en USA."
+         data-en="Door-to-door import / export from Monterrey, MX to any destination in the USA.">Importación / exportación door to door desde Monterrey, MX a cualquier destino en USA.</p>
+      <details><summary data-es="+ Ver más" data-en="+ See more">+ Ver más</summary>
+      <ul class="svc-list">
+        <li data-es="Cruce fronterizo 365 días del año" data-en="Border crossing 365 days a year">Cruce fronterizo 365 días del año</li>
+        <li data-es="Rutas dedicadas en todo USA (FTL o LTL)" data-en="Dedicated routes across the USA (FTL or LTL)">Rutas dedicadas en todo USA (FTL o LTL)</li>
+        <li data-es="Carga consolidada de exportación (repartos)" data-en="Consolidated export freight (multi-stop deliveries)">Carga consolidada de exportación (repartos)</li>
+        <li data-es="Servicio normal o expeditado desde y hacia MX en:" data-en="Regular or expedited service to and from MX on:">Servicio normal o expeditado desde y hacia MX en:</li>
+        <li class="sub" data-es="Caja seca 53'" data-en="53' dry van">Caja seca 53'</li>
+        <li class="sub">Sprinter Van / 16' 18' Box Truck / 26' Straight Truck</li>
+        <li class="sub" data-es="Expeditado aéreo de paquetería (hand carry service)" data-en="Expedited air parcel (hand carry service)">Expeditado aéreo de paquetería (hand carry service)</li>
+      </ul></details></div>
+    <div class="card reveal"><div class="photo"><img src="assets/comercio.jpg" alt="Andenes de carga y descarga" loading="lazy"></div><h3 data-es="Logística" data-en="Logistics">Logística</h3>
+      <p data-es="Warehouse &amp; forwarding y servicios aduanales bajo el mismo techo."
+         data-en="Warehouse &amp; forwarding and customs services under one roof.">Warehouse &amp; forwarding y servicios aduanales bajo el mismo techo.</p>
+      <details><summary data-es="+ Ver más" data-en="+ See more">+ Ver más</summary>
+      <ul class="svc-list">
+        <li class="svc-h">Warehouse &amp; Forwarding</li>
+        <li data-es="Crossdocking / transbordos 365 días (caja seca / flatbed)" data-en="Cross-docking / transloading 365 days a year (dry van / flatbed)">Crossdocking / transbordos 365 días (caja seca / flatbed)</li>
+        <li data-es="Almacenamiento / distribución" data-en="Warehousing / distribution">Almacenamiento / distribución</li>
+        <li data-es="Revisión de mercancías y revisiones a domicilio" data-en="Freight inspection and on-site inspections">Revisión de mercancías y revisiones a domicilio</li>
+        <li data-es="Cherry picking / paquetería" data-en="Cherry picking / parcel">Cherry picking / paquetería</li>
+        <li data-es="Empaque / reempaque / etiquetado NOM" data-en="Packing / repacking / NOM labeling">Empaque / reempaque / etiquetado NOM</li>
+        <li data-es="Inspecciones de calidad / sorteo de materiales" data-en="Quality inspections / material sorting">Inspecciones de calidad / sorteo de materiales</li>
+        <li class="svc-h" data-es="Aduanal" data-en="Customs">Aduanal</li>
+        <li data-es="Tráfico / customer service" data-en="Traffic / customer service">Tráfico / customer service</li>
+        <li data-es="Pedimentos de importación / exportación PAT 3601" data-en="Import / export pedimentos PAT 3601">Pedimentos de importación / exportación PAT 3601</li>
+        <li>US Customs Brokerage (Hugo Campos CHB)</li>
+        <li>Shipper Export / Cargo Manifest / Inbonds</li>
+      </ul></details></div>
     <div class="card reveal"><div class="photo"><img src="assets/carga.jpg" alt="Carga de vehículo en remolque de Lever Group" loading="lazy"></div><h3 data-es="Garantía en cada viaje" data-en="Guaranteed on every trip">Garantía en cada viaje</h3>
-      <p data-es="La relación valor / precio que ofrecemos está garantizada por escrito. Cuentas de tracking para nuestros clientes, como MacroPoint y GeoTab."
-         data-en="The value for money we offer is guaranteed in writing. Tracking accounts for our clients, such as MacroPoint and GeoTab.">La relación valor / precio que ofrecemos está garantizada por escrito. Cuentas de tracking para nuestros clientes, como MacroPoint y GeoTab.</p></div>
+      <p data-es="Monitoreo satelital 24/7 en México y USA."
+         data-en="24/7 satellite monitoring in Mexico and the USA.">Monitoreo satelital 24/7 en México y USA.</p>
+      <details><summary data-es="+ Ver más" data-en="+ See more">+ Ver más</summary>
+      <ul class="svc-list">
+        <li data-es="Cuenta de tracking para el cliente como:" data-en="Client tracking account, such as:">Cuenta de tracking para el cliente como:</li>
+        <li class="sub" data-es="MacroPoint (reporte por email cada 15 min)" data-en="MacroPoint (email report every 15 min)">MacroPoint (reporte por email cada 15 min)</li>
+        <li class="sub">GeoTab</li>
+        <li data-es="Carga asegurada por hasta USD $100K (o superior si fuera requerido por el cliente)" data-en="Freight insured up to USD $100K (or higher if the client requires it)">Carga asegurada por hasta USD $100K (o superior si fuera requerido por el cliente)</li>
+        <li data-es="Soporte mecánico Ryder 24 hrs en la ruta, o reemplazo de unidad en un máximo de 4 hrs" data-en="24-hr Ryder mechanical support on the road, or unit replacement within 4 hrs max">Soporte mecánico Ryder 24 hrs en la ruta, o reemplazo de unidad en un máximo de 4 hrs</li>
+        <li data-es="Servicio al cliente 24/7/365" data-en="Customer service 24/7/365">Servicio al cliente 24/7/365</li>
+      </ul></details></div>
+    <div class="card reveal"><div class="photo"><img src="assets/almacen.jpg" alt="Interior del almacén con montacargas y racks" loading="lazy"></div><h3 data-es="Oficinas + Almacén" data-en="Offices + Warehouse">Oficinas + Almacén</h3>
+      <p data-es="Instalaciones ubicadas estratégicamente entre los dos puentes internacionales más importantes de Texas, en Millenium Industrial Park."
+         data-en="Facilities strategically located between the two most important international bridges in Texas, at Millenium Industrial Park.">Instalaciones ubicadas estratégicamente entre los dos puentes internacionales más importantes de Texas, en Millenium Industrial Park.</p>
+      <details><summary data-es="+ Ver más" data-en="+ See more">+ Ver más</summary>
+      <ul class="svc-list">
+        <li>Lever Group, LLC · Elyssen Logistics &amp; Engineering, LLC — 1641 World Trade Center Loop, Laredo, TX 78045</li>
+        <li data-es="Contamos con CCTV 24/7, con acceso remoto disponible para gerencia / cliente" data-en="24/7 CCTV, with remote access available for management / clients">Contamos con CCTV 24/7, con acceso remoto disponible para gerencia / cliente</li>
+        <li data-es="Superficie total: 6,500 m² / Bodega: 2,000 m²" data-en="Total area: 6,500 m² / Warehouse: 2,000 m²">Superficie total: 6,500 m² / Bodega: 2,000 m²</li>
+        <li data-es="Sistemas centralizados de seguridad" data-en="Centralized security systems">Sistemas centralizados de seguridad</li>
+      </ul></details></div>
   </div>
 </div></section>
 
