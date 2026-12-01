@@ -91,7 +91,7 @@
 <body>
 <header>
   <div class="wrap"><nav>
-    <div class="brand"><img class="logo" src="assets/logo.svg" alt="Lever Group, LLC">LEVER <span>GROUP</span></div>
+    <div class="brand"><img class="logo" src="assets/logo.svg" alt="Lever Group, LLC"></div>
     <ul>
       <li><a href="#servicios" data-es="Servicios" data-en="Services">Servicios</a></li>
       <li><a href="#nosotros" data-es="Quiénes somos" data-en="About us">Quiénes somos</a></li>
@@ -183,9 +183,13 @@
   <p class="sub reveal" data-es="Déjanos tus datos y te contacta un asesor."
      data-en="Leave your details and an advisor will contact you.">Déjanos tus datos y te contacta un asesor.</p>
   <p class="sub reveal"><span data-es="¿Prefieres escribirnos directo? Cotizaciones:" data-en="Prefer to write us directly? Quotes:">¿Prefieres escribirnos directo? Cotizaciones:</span> <a href="mailto:maxine.fox@leverg.com">maxine.fox@leverg.com</a></p>
-  <!-- El formulario compone un correo a maxine.fox@leverg.com (mailto) con los datos del cliente.
-       Al publicar, se puede conectar a un servicio gratuito de formularios que entregue al mismo correo. -->
-  <form id="quoteForm" class="reveal" action="mailto:maxine.fox@leverg.com" method="post" enctype="text/plain">
+  <!-- Formulario conectado vía FormSubmit: entrega directo a maxine.fox@leverg.com.
+       Requiere activación única desde el primer envío de prueba (enlace en el correo de FormSubmit). -->
+  <form id="quoteForm" class="reveal" action="https://formsubmit.co/maxine.fox@leverg.com" method="post">
+    <input type="hidden" name="_subject" value="Cotización — leverg.com">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next" value="https://ebber11.github.io/leverg-website/?v=2#cotiza">
+    <input type="text" name="_honey" style="display:none">
     <label><span data-es="Nombre *" data-en="Name *">Nombre *</span><input name="Nombre" required></label>
     <label><span data-es="Empresa" data-en="Company">Empresa</span><input name="Empresa"></label>
     <label><span data-es="Correo *" data-en="Email *">Correo *</span><input type="email" name="Correo" required></label>
