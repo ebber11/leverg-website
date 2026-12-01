@@ -229,22 +229,7 @@
     revealEls.forEach(el => io.observe(el));
   }
 
-  // Quote form: compose an email to Maxine with the form fields.
-  document.getElementById('quoteForm').addEventListener('submit', ev => {
-    ev.preventDefault();
-    const f = ev.target;
-    const lines = [
-      'Nombre: ' + f.Nombre.value,
-      'Empresa: ' + f.Empresa.value,
-      'Correo: ' + f.Correo.value,
-      'Teléfono: ' + f.Telefono.value,
-      'Mensaje: ' + f.Mensaje.value
-    ];
-    const url = 'mailto:maxine.fox@leverg.com'
-      + '?subject=' + encodeURIComponent('Cotización — leverg.com')
-      + '&body=' + encodeURIComponent(lines.join('\n'));
-    window.location.href = url;
-  });
+  // Quote form: posts natively to FormSubmit (delivers to maxine.fox@leverg.com). No JS handler.
 </script>
 </body>
 </html>
