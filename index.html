@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lever Group, LLC | Soluciones de Logística</title>
+<title>Lever Group, LLC | Logistics Solutions</title>
 <meta name="description" content="Lever Group y Elyssen Logistics & Engineering: transporte, almacén y comercio exterior entre México, Estados Unidos y Canadá. Base en Laredo, Texas. Monitoreo satelital 24/7.">
 <meta property="og:title" content="Lever Group, LLC | Soluciones de Logística">
 <meta property="og:description" content="Cruzamos la frontera por ti: transporte, almacén y comercio exterior entre México, Estados Unidos y Canadá. Base en Laredo, Texas.">
@@ -12,7 +12,7 @@
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <style>
   :root { --bg:#0d1319; --bg2:#141e29; --card:#1a2635; --ink:#e9eff5; --muted:#a3b4c4;
-          --accent:#f5a623; --accent-ink:#171106; --accent2:#39a8ff; --line:#28394d;
+          --accent:#ff3131; --accent-ink:#160404; --accent2:#39a8ff; --line:#28394d;
           --radius:16px; }
   * { box-sizing:border-box; margin:0; padding:0; }
   html { scroll-behavior:smooth; scroll-padding-top:84px; }
@@ -32,6 +32,14 @@
   nav ul a.track:hover { border-color:var(--accent); }
   .lang { background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:6px 12px; cursor:pointer; font-weight:700; transition:border-color .25s ease, transform .25s ease; }
   .lang:hover { border-color:var(--accent); transform:translateY(-1px); }
+  .lang-group { display:flex; gap:6px; align-items:center; }
+  .lang.active { border-color:var(--accent); color:var(--accent); }
+  .hero-video { margin-top:32px; max-width:560px; border-radius:var(--radius); overflow:hidden; border:1px solid var(--line); background:#000; box-shadow:0 18px 40px rgba(0,0,0,.5), 0 12px 34px rgba(255,49,49,.16); }
+  .hero-video video { width:100%; height:auto; display:block; }
+  .elyssen-map { margin-top:18px; }
+  .elyssen-map a { display:inline-flex; align-items:center; gap:8px; font-weight:700; text-decoration:none; }
+  .elyssen-map a:hover { text-decoration:underline; }
+  .elyssen-map svg { width:17px; height:17px; flex:none; }
 
   /* Hero */
   .hero { position:relative; padding:96px 0 84px; overflow:hidden; isolation:isolate; }
@@ -47,7 +55,7 @@
   .btn { display:inline-flex; align-items:center; gap:9px; padding:13px 24px; border-radius:11px; font-weight:700; text-decoration:none; cursor:pointer; border:1px solid transparent; transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease, background .25s ease; font-size:1rem; }
   .btn svg { width:18px; height:18px; flex:none; }
   .btn-primary { background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
-  .btn-primary:hover { transform:translateY(-2px); box-shadow:0 10px 24px rgba(245,166,35,.35); }
+  .btn-primary:hover { transform:translateY(-2px); box-shadow:0 10px 24px rgba(255,49,49,.38); }
   .btn-ghost { border-color:rgba(233,239,245,.45); color:var(--ink); background:rgba(13,19,25,.35); }
   .btn-ghost:hover { border-color:var(--accent); transform:translateY(-2px); }
   .hero .micro { margin-top:20px; color:var(--muted); font-size:.93rem; display:flex; align-items:center; gap:9px; }
@@ -58,7 +66,7 @@
   .quick-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
   .quick a { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:18px 16px; text-decoration:none; color:var(--ink); display:flex; align-items:center; gap:13px; font-weight:700; transition:transform .3s ease, border-color .3s ease, box-shadow .3s ease; }
   .quick a:hover { transform:translateY(-4px); border-color:var(--accent); box-shadow:0 14px 28px rgba(0,0,0,.35); }
-  .quick .ic { width:42px; height:42px; flex:none; border-radius:11px; background:rgba(245,166,35,.14); display:grid; place-items:center; color:var(--accent); }
+  .quick .ic { width:42px; height:42px; flex:none; border-radius:11px; background:rgba(255,49,49,.15); display:grid; place-items:center; color:var(--accent); }
   .quick .ic svg { width:22px; height:22px; }
   .quick small { display:block; color:var(--muted); font-weight:500; font-size:.82rem; line-height:1.35; }
 
@@ -175,100 +183,107 @@
   <div class="wrap"><nav>
     <a class="brand" href="#inicio"><img src="assets/logo.svg" alt="Lever Group, LLC"></a>
     <ul>
-      <li><a href="#servicios" data-es="Servicios" data-en="Services">Servicios</a></li>
-      <li><a href="#nosotros" data-es="Quiénes somos" data-en="About us">Quiénes somos</a></li>
-      <li><a href="#clientes" data-es="Clientes" data-en="Clients">Clientes</a></li>
-      <li><a href="#cobertura" data-es="Cobertura" data-en="Coverage">Cobertura</a></li>
-      <li><a href="#cotiza" data-es="Cotiza" data-en="Get a quote">Cotiza</a></li>
-      <li><a class="track" href="https://my.geotab.com/lever_group" target="_blank" rel="noopener" data-es="Rastreo de unidades" data-en="Unit tracking">Rastreo de unidades</a></li>
+      <li><a href="#servicios" data-es="Servicios" data-en="Services" data-ko="서비스">Servicios</a></li>
+      <li><a href="#nosotros" data-es="Quiénes somos" data-en="About us" data-ko="회사 소개">Quiénes somos</a></li>
+      <li><a href="#clientes" data-es="Clientes" data-en="Clients" data-ko="고객사">Clientes</a></li>
+      <li><a href="#cobertura" data-es="Cobertura" data-en="Coverage" data-ko="서비스 지역">Cobertura</a></li>
+      <li><a href="#cotiza" data-es="Cotiza" data-en="Get a quote" data-ko="견적 문의">Cotiza</a></li>
+      <li><a class="track" href="https://my.geotab.com/lever_group" target="_blank" rel="noopener" data-es="Rastreo de unidades" data-en="Unit tracking" data-ko="차량 추적">Rastreo de unidades</a></li>
     </ul>
-    <button class="lang" id="langBtn" type="button">EN</button>
+    <div class="lang-group" role="group" aria-label="Language / Idioma"><button class="lang" type="button" data-lang-btn="en">EN</button><button class="lang" type="button" data-lang-btn="es">ES</button><button class="lang" type="button" data-lang-btn="ko">한국어</button></div>
   </nav></div>
 </header>
 
 <div class="hero" id="inicio"><div class="wrap">
-  <div class="kicker reveal" data-es="Laredo, Texas · Frontera México – EE. UU." data-en="Laredo, Texas · Mexico – U.S. Border">Laredo, Texas · Frontera México – EE. UU.</div>
-  <h1 class="reveal"><span data-es="Cruzamos la frontera" data-en="We cross the border">Cruzamos la frontera</span> <em data-es="por ti" data-en="for you">por ti</em></h1>
+  <div class="kicker reveal" data-es="Laredo, Texas · Frontera México – EE. UU." data-en="Laredo, Texas · Mexico – U.S. Border" data-ko="텍사스주 러레이도 · 멕시코–미국 국경">Laredo, Texas · Frontera México – EE. UU.</div>
+  <h1 class="reveal"><span data-es="Cruzamos la frontera" data-en="We cross the border" data-ko="국경을 대신">Cruzamos la frontera</span> <em data-es="por ti" data-en="for you" data-ko="넘어드립니다">por ti</em></h1>
   <p class="lead reveal" data-es="Hacemos que las cosas sucedan: procesos simples, transparentes, en comunicación y coordinación continua con nuestros clientes, proveedores y socios comerciales."
-     data-en="We make things happen: simple, transparent processes, in continuous communication and coordination with our clients, suppliers and business partners.">Hacemos que las cosas sucedan: procesos simples, transparentes, en comunicación y coordinación continua con nuestros clientes, proveedores y socios comerciales.</p>
+     data-en="We make things happen: simple, transparent processes, in continuous communication and coordination with our clients, suppliers and business partners."
+     data-ko="일을 성사시킵니다. 단순하고 투명한 프로세스로, 고객, 공급업체, 비즈니스 파트너와 끊임없이 소통하고 협력합니다.">Hacemos que las cosas sucedan: procesos simples, transparentes, en comunicación y coordinación continua con nuestros clientes, proveedores y socios comerciales.</p>
   <div class="cta-row reveal">
-    <a class="btn btn-primary" href="#cotiza" data-es="Cotiza con nosotros" data-en="Get a quote">Cotiza con nosotros</a>
-    <a class="btn btn-ghost" href="https://my.geotab.com/lever_group" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span data-es="Rastrea tu carga" data-en="Track your freight">Rastrea tu carga</span></a>
+    <a class="btn btn-primary" href="#cotiza" data-es="Cotiza con nosotros" data-en="Get a quote" data-ko="견적 문의하기">Cotiza con nosotros</a>
+    <a class="btn btn-ghost" href="https://my.geotab.com/lever_group" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span data-es="Rastrea tu carga" data-en="Track your freight" data-ko="화물 추적하기">Rastrea tu carga</span></a>
   </div>
-  <div class="micro reveal"><span class="dot"></span><span data-es="Monitoreo satelital 24/7 · Cuentas de rastreo MacroPoint y GeoTab para nuestros clientes" data-en="24/7 satellite monitoring · MacroPoint and GeoTab tracking accounts for our clients">Monitoreo satelital 24/7 · Cuentas de rastreo MacroPoint y GeoTab para nuestros clientes</span></div>
+  <div class="micro reveal"><span class="dot"></span><span data-es="Monitoreo satelital 24/7 · Cuentas de rastreo MacroPoint y GeoTab para nuestros clientes" data-en="24/7 satellite monitoring · MacroPoint and GeoTab tracking accounts for our clients" data-ko="연중무휴 24시간 위성 모니터링 · 고객을 위한 MacroPoint 및 GeoTab 추적 계정">Monitoreo satelital 24/7 · Cuentas de rastreo MacroPoint y GeoTab para nuestros clientes</span></div>
+  <div class="hero-video reveal"><video id="laserVideo" autoplay muted loop playsinline preload="metadata" poster="assets/laser-poster.jpg" aria-label="Lever Group logo animation"><source src="assets/laser-logo.mp4" type="video/mp4"></video></div>
 </div></div>
 
 <div class="quick"><div class="wrap"><div class="quick-grid">
-  <a class="reveal" href="#cotiza"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h13M4 12h9M4 17h13"/><path d="M18.5 10.5 21 12l-2.5 1.5"/></svg></span><span><span data-es="Cotizar" data-en="Get a quote">Cotizar</span><small data-es="Respuesta el mismo día hábil" data-en="Reply the same business day">Respuesta el mismo día hábil</small></span></a>
-  <a class="reveal" href="https://my.geotab.com/lever_group" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span><span><span data-es="Rastreo de unidades" data-en="Unit tracking">Rastreo de unidades</span><small data-es="Tu carga, en vivo, con tu cuenta" data-en="Your freight, live, with your account">Tu carga, en vivo, con tu cuenta</small></span></a>
-  <a class="reveal" href="https://wa.me/19562822318" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-4.4-7.7L21 4l-.7 4.3c.4 1.1.7 2.4.7 3.7z"/><path d="M8.8 9.2c.4 2.3 3.7 5.6 6 6l1.7-1.7 2.8 1.4c-.3 1.7-1.2 2.4-2.9 2.1-4.9-.8-9.3-5.2-10.1-10.1-.3-1.7.4-2.6 2.1-2.9l1.4 2.8z" fill="currentColor" stroke="none" opacity=".28"/></svg></span><span>WhatsApp<small data-es="Escríbenos directo" data-en="Message us directly">Escríbenos directo</small></span></a>
-  <a class="reveal" href="tel:+19562822318"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span><span data-es="Llamar" data-en="Call us">Llamar</span><small>+1 (956) 282-2318</small></span></a>
+  <a class="reveal" href="#cotiza"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h13M4 12h9M4 17h13"/><path d="M18.5 10.5 21 12l-2.5 1.5"/></svg></span><span><span data-es="Cotizar" data-en="Get a quote" data-ko="견적 문의">Cotizar</span><small data-es="Respuesta el mismo día hábil" data-en="Reply the same business day" data-ko="영업일 기준 당일 답변">Respuesta el mismo día hábil</small></span></a>
+  <a class="reveal" href="https://my.geotab.com/lever_group" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span><span><span data-es="Rastreo de unidades" data-en="Unit tracking" data-ko="차량 추적">Rastreo de unidades</span><small data-es="Tu carga, en vivo, con tu cuenta" data-en="Your freight, live, with your account" data-ko="고객 계정으로 실시간 화물 조회">Tu carga, en vivo, con tu cuenta</small></span></a>
+  <a class="reveal" href="https://wa.me/19562822318" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-4.4-7.7L21 4l-.7 4.3c.4 1.1.7 2.4.7 3.7z"/><path d="M8.8 9.2c.4 2.3 3.7 5.6 6 6l1.7-1.7 2.8 1.4c-.3 1.7-1.2 2.4-2.9 2.1-4.9-.8-9.3-5.2-10.1-10.1-.3-1.7.4-2.6 2.1-2.9l1.4 2.8z" fill="currentColor" stroke="none" opacity=".28"/></svg></span><span>WhatsApp<small data-es="Escríbenos directo" data-en="Message us directly" data-ko="바로 문의하기">Escríbenos directo</small></span></a>
+  <a class="reveal" href="tel:+19562822318"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span><span data-es="Llamar" data-en="Call us" data-ko="전화 걸기">Llamar</span><small>+1 (956) 282-2318</small></span></a>
 </div></div></div>
 
 <div class="stats"><div class="wrap"><div class="stats-grid">
-  <div class="stat reveal"><b>24/7</b><span data-es="Monitoreo satelital, México y EE. UU." data-en="Satellite monitoring, Mexico &amp; U.S.">Monitoreo satelital, México y EE. UU.</span></div>
-  <div class="stat reveal"><b>365</b><span data-es="Días de cruce fronterizo al año" data-en="Days of border crossing a year">Días de cruce fronterizo al año</span></div>
-  <div class="stat reveal"><b>3</b><span data-es="Países de cobertura: USA, Canadá y México" data-en="Countries covered: USA, Canada &amp; Mexico">Países de cobertura: USA, Canadá y México</span></div>
-  <div class="stat reveal"><b>2</b><span data-es="Empresas, un mismo equipo: Lever + Elyssen" data-en="Companies, one team: Lever + Elyssen">Empresas, un mismo equipo: Lever + Elyssen</span></div>
+  <div class="stat reveal"><b>24/7</b><span data-es="Monitoreo satelital, México y EE. UU." data-en="Satellite monitoring, Mexico &amp; U.S." data-ko="멕시코 및 미국 위성 모니터링">Monitoreo satelital, México y EE. UU.</span></div>
+  <div class="stat reveal"><b>365</b><span data-es="Días de cruce fronterizo al año" data-en="Days of border crossing a year" data-ko="연간 국경 통관 일수">Días de cruce fronterizo al año</span></div>
+  <div class="stat reveal"><b>3</b><span data-es="Países de cobertura: USA, Canadá y México" data-en="Countries covered: USA, Canada &amp; Mexico" data-ko="서비스 국가: 미국, 캐나다, 멕시코">Países de cobertura: USA, Canadá y México</span></div>
+  <div class="stat reveal"><b>2</b><span data-es="Empresas, un mismo equipo: Lever + Elyssen" data-en="Companies, one team: Lever + Elyssen" data-ko="두 회사, 하나의 팀: Lever + Elyssen">Empresas, un mismo equipo: Lever + Elyssen</span></div>
 </div></div></div>
 
 <section id="servicios"><div class="wrap">
-  <h2 class="reveal" data-es="Servicios" data-en="Services">Servicios</h2>
+  <h2 class="reveal" data-es="Servicios" data-en="Services" data-ko="서비스">Servicios</h2>
   <p class="sub reveal" data-es="Soluciones integrales a las necesidades específicas de cada cliente en materia de comercio exterior, logística y transporte."
-     data-en="Comprehensive solutions tailored to each client's specific foreign-trade, logistics and transportation needs.">Soluciones integrales a las necesidades específicas de cada cliente en materia de comercio exterior, logística y transporte.</p>
+     data-en="Comprehensive solutions tailored to each client's specific foreign-trade, logistics and transportation needs."
+     data-ko="무역, 물류 및 운송 분야에서 각 고객의 구체적인 요구에 맞춘 종합 솔루션을 제공합니다.">Soluciones integrales a las necesidades específicas de cada cliente en materia de comercio exterior, logística y transporte.</p>
   <div class="grid grid-2x2">
-    <div class="card reveal"><div class="photo"><img src="assets/transporte.jpg" alt="Flota de camiones de Lever Group" loading="lazy"></div><h3 data-es="Transporte" data-en="Transportation">Transporte</h3>
+    <div class="card reveal"><div class="photo"><img src="assets/transporte.jpg" alt="Flota de camiones de Lever Group" loading="lazy"></div><h3 data-es="Transporte" data-en="Transportation" data-ko="운송">Transporte</h3>
       <p data-es="Importación / exportación door to door desde Monterrey, MX a cualquier destino en USA."
-         data-en="Door-to-door import / export from Monterrey, MX to any destination in the USA.">Importación / exportación door to door desde Monterrey, MX a cualquier destino en USA.</p>
-      <details><summary data-es="+ Ver más" data-en="+ See more">+ Ver más</summary>
+         data-en="Door-to-door import / export from Monterrey, MX to any destination in the USA."
+         data-ko="멕시코 몬테레이에서 미국 내 모든 목적지까지 도어 투 도어 수출입 운송">Importación / exportación door to door desde Monterrey, MX a cualquier destino en USA.</p>
+      <details><summary data-es="+ Ver más" data-en="+ See more" data-ko="+ 더 보기">+ Ver más</summary>
       <ul class="svc-list">
-        <li data-es="Cruce fronterizo 365 días del año" data-en="Border crossing 365 days a year">Cruce fronterizo 365 días del año</li>
-        <li data-es="Rutas dedicadas en todo USA (FTL o LTL)" data-en="Dedicated routes across the USA (FTL or LTL)">Rutas dedicadas en todo USA (FTL o LTL)</li>
-        <li data-es="Carga consolidada de exportación (repartos)" data-en="Consolidated export freight (multi-stop deliveries)">Carga consolidada de exportación (repartos)</li>
-        <li data-es="Servicio normal o expeditado desde y hacia MX en:" data-en="Regular or expedited service to and from MX on:">Servicio normal o expeditado desde y hacia MX en:</li>
-        <li class="sub" data-es="Caja seca 53'" data-en="53' dry van">Caja seca 53'</li>
+        <li data-es="Cruce fronterizo 365 días del año" data-en="Border crossing 365 days a year" data-ko="연 365일 국경 통관">Cruce fronterizo 365 días del año</li>
+        <li data-es="Rutas dedicadas en todo USA (FTL o LTL)" data-en="Dedicated routes across the USA (FTL or LTL)" data-ko="미국 전역 전용 노선 (FTL 또는 LTL)">Rutas dedicadas en todo USA (FTL o LTL)</li>
+        <li data-es="Carga consolidada de exportación (repartos)" data-en="Consolidated export freight (multi-stop deliveries)" data-ko="수출 혼재 화물 (다중 지점 배송)">Carga consolidada de exportación (repartos)</li>
+        <li data-es="Servicio normal o expeditado desde y hacia MX en:" data-en="Regular or expedited service to and from MX on:" data-ko="멕시코 발착 일반 및 특송 서비스:">Servicio normal o expeditado desde y hacia MX en:</li>
+        <li class="sub" data-es="Caja seca 53'" data-en="53' dry van" data-ko="53피트 드라이밴">Caja seca 53'</li>
         <li class="sub">Sprinter Van / 16' 18' Box Truck / 26' Straight Truck</li>
-        <li class="sub" data-es="Expeditado aéreo de paquetería (hand carry service)" data-en="Expedited air parcel (hand carry service)">Expeditado aéreo de paquetería (hand carry service)</li>
+        <li class="sub" data-es="Expeditado aéreo de paquetería (hand carry service)" data-en="Expedited air parcel (hand carry service)" data-ko="항공 특송 소포 (핸드캐리 서비스)">Expeditado aéreo de paquetería (hand carry service)</li>
       </ul></details></div>
-    <div class="card reveal"><div class="photo"><img src="assets/comercio.jpg" alt="Andenes de carga y descarga" loading="lazy"></div><h3 data-es="Logística" data-en="Logistics">Logística</h3>
+    <div class="card reveal"><div class="photo"><img src="assets/comercio.jpg" alt="Andenes de carga y descarga" loading="lazy"></div><h3 data-es="Logística" data-en="Logistics" data-ko="물류">Logística</h3>
       <p data-es="Warehouse &amp; forwarding y servicios aduanales bajo el mismo techo."
-         data-en="Warehouse &amp; forwarding and customs services under one roof.">Warehouse &amp; forwarding y servicios aduanales bajo el mismo techo.</p>
-      <details><summary data-es="+ Ver más" data-en="+ See more">+ Ver más</summary>
+         data-en="Warehouse &amp; forwarding and customs services under one roof."
+         data-ko="창고 및 포워딩과 통관 서비스를 한곳에서 제공합니다.">Warehouse &amp; forwarding y servicios aduanales bajo el mismo techo.</p>
+      <details><summary data-es="+ Ver más" data-en="+ See more" data-ko="+ 더 보기">+ Ver más</summary>
       <ul class="svc-list">
         <li class="svc-h">Warehouse &amp; Forwarding</li>
-        <li data-es="Crossdocking / transbordos 365 días (caja seca / flatbed)" data-en="Cross-docking / transloading 365 days a year (dry van / flatbed)">Crossdocking / transbordos 365 días (caja seca / flatbed)</li>
-        <li data-es="Almacenamiento / distribución" data-en="Warehousing / distribution">Almacenamiento / distribución</li>
-        <li data-es="Revisión de mercancías y revisiones a domicilio" data-en="Freight inspection and on-site inspections">Revisión de mercancías y revisiones a domicilio</li>
-        <li data-es="Cherry picking / paquetería" data-en="Cherry picking / parcel">Cherry picking / paquetería</li>
-        <li data-es="Empaque / reempaque / etiquetado NOM" data-en="Packing / repacking / NOM labeling">Empaque / reempaque / etiquetado NOM</li>
-        <li data-es="Inspecciones de calidad / sorteo de materiales" data-en="Quality inspections / material sorting">Inspecciones de calidad / sorteo de materiales</li>
-        <li class="svc-h" data-es="Aduanal" data-en="Customs">Aduanal</li>
-        <li data-es="Tráfico / customer service" data-en="Traffic / customer service">Tráfico / customer service</li>
-        <li data-es="Pedimentos de importación / exportación PAT 3601" data-en="Import / export pedimentos PAT 3601">Pedimentos de importación / exportación PAT 3601</li>
+        <li data-es="Crossdocking / transbordos 365 días (caja seca / flatbed)" data-en="Cross-docking / transloading 365 days a year (dry van / flatbed)" data-ko="크로스도킹 / 연 365일 환적 (드라이밴 / 플랫베드)">Crossdocking / transbordos 365 días (caja seca / flatbed)</li>
+        <li data-es="Almacenamiento / distribución" data-en="Warehousing / distribution" data-ko="보관 / 유통">Almacenamiento / distribución</li>
+        <li data-es="Revisión de mercancías y revisiones a domicilio" data-en="Freight inspection and on-site inspections" data-ko="화물 검수 및 현장 검수">Revisión de mercancías y revisiones a domicilio</li>
+        <li data-es="Cherry picking / paquetería" data-en="Cherry picking / parcel" data-ko="Cherry picking / 소포 서비스">Cherry picking / paquetería</li>
+        <li data-es="Empaque / reempaque / etiquetado NOM" data-en="Packing / repacking / NOM labeling" data-ko="포장 / 재포장 / NOM 라벨링">Empaque / reempaque / etiquetado NOM</li>
+        <li data-es="Inspecciones de calidad / sorteo de materiales" data-en="Quality inspections / material sorting" data-ko="품질 검사 / 자재 선별">Inspecciones de calidad / sorteo de materiales</li>
+        <li class="svc-h" data-es="Aduanal" data-en="Customs" data-ko="통관">Aduanal</li>
+        <li data-es="Tráfico / customer service" data-en="Traffic / customer service" data-ko="통관 업무 / 고객 서비스">Tráfico / customer service</li>
+        <li data-es="Pedimentos de importación / exportación PAT 3601" data-en="Import / export pedimentos PAT 3601" data-ko="수출입 페디멘토(Pedimento) PAT 3601">Pedimentos de importación / exportación PAT 3601</li>
         <li>US Customs Brokerage (Hugo Campos CHB)</li>
         <li>Shipper Export / Cargo Manifest / Inbonds</li>
       </ul></details></div>
-    <div class="card reveal"><div class="photo"><img src="assets/carga.jpg" alt="Carga de vehículo en remolque de Lever Group" loading="lazy"></div><h3 data-es="Garantía en cada viaje" data-en="Guaranteed on every trip">Garantía en cada viaje</h3>
+    <div class="card reveal"><div class="photo"><img src="assets/carga.jpg" alt="Carga de vehículo en remolque de Lever Group" loading="lazy"></div><h3 data-es="Garantía en cada viaje" data-en="Guaranteed on every trip" data-ko="모든 운송에 대한 보장">Garantía en cada viaje</h3>
       <p data-es="Monitoreo satelital 24/7 en México y USA."
-         data-en="24/7 satellite monitoring in Mexico and the USA.">Monitoreo satelital 24/7 en México y USA.</p>
-      <details><summary data-es="+ Ver más" data-en="+ See more">+ Ver más</summary>
+         data-en="24/7 satellite monitoring in Mexico and the USA."
+         data-ko="멕시코와 미국에서 연중무휴 24시간 위성 모니터링을 제공합니다.">Monitoreo satelital 24/7 en México y USA.</p>
+      <details><summary data-es="+ Ver más" data-en="+ See more" data-ko="+ 더 보기">+ Ver más</summary>
       <ul class="svc-list">
-        <li data-es="Cuenta de tracking para el cliente como:" data-en="Client tracking account, such as:">Cuenta de tracking para el cliente como:</li>
-        <li class="sub" data-es="MacroPoint (reporte por email cada 15 min)" data-en="MacroPoint (email report every 15 min)">MacroPoint (reporte por email cada 15 min)</li>
+        <li data-es="Cuenta de tracking para el cliente como:" data-en="Client tracking account, such as:" data-ko="고객 전용 추적 계정 제공:">Cuenta de tracking para el cliente como:</li>
+        <li class="sub" data-es="MacroPoint (reporte por email cada 15 min)" data-en="MacroPoint (email report every 15 min)" data-ko="MacroPoint (15분 간격 이메일 보고)">MacroPoint (reporte por email cada 15 min)</li>
         <li class="sub">GeoTab</li>
-        <li data-es="Carga asegurada por hasta USD $100K (o superior si fuera requerido por el cliente)" data-en="Freight insured up to USD $100K (or higher if the client requires it)">Carga asegurada por hasta USD $100K (o superior si fuera requerido por el cliente)</li>
-        <li data-es="Soporte mecánico Ryder 24 hrs en la ruta, o reemplazo de unidad en un máximo de 4 hrs" data-en="24-hr Ryder mechanical support on the road, or unit replacement within 4 hrs max">Soporte mecánico Ryder 24 hrs en la ruta, o reemplazo de unidad en un máximo de 4 hrs</li>
-        <li data-es="Servicio al cliente 24/7/365" data-en="Customer service 24/7/365">Servicio al cliente 24/7/365</li>
+        <li data-es="Carga asegurada por hasta USD $100K (o superior si fuera requerido por el cliente)" data-en="Freight insured up to USD $100K (or higher if the client requires it)" data-ko="최대 미화 100,000달러까지 화물 보험 적용 (고객 요청 시 한도 상향 가능)">Carga asegurada por hasta USD $100K (o superior si fuera requerido por el cliente)</li>
+        <li data-es="Soporte mecánico Ryder 24 hrs en la ruta, o reemplazo de unidad en un máximo de 4 hrs" data-en="24-hr Ryder mechanical support on the road, or unit replacement within 4 hrs max" data-ko="운행 중 24시간 Ryder 정비 지원 또는 최대 4시간 이내 차량 교체">Soporte mecánico Ryder 24 hrs en la ruta, o reemplazo de unidad en un máximo de 4 hrs</li>
+        <li data-es="Servicio al cliente 24/7/365" data-en="Customer service 24/7/365" data-ko="연중무휴 24시간 고객 서비스">Servicio al cliente 24/7/365</li>
       </ul></details></div>
-    <div class="card reveal"><div class="photo"><img src="assets/almacen.jpg" alt="Interior del almacén con montacargas y racks" loading="lazy"></div><h3 data-es="Oficinas + Almacén" data-en="Offices + Warehouse">Oficinas + Almacén</h3>
+    <div class="card reveal"><div class="photo"><img src="assets/almacen.jpg" alt="Interior del almacén con montacargas y racks" loading="lazy"></div><h3 data-es="Oficinas + Almacén" data-en="Offices + Warehouse" data-ko="사무실 + 창고">Oficinas + Almacén</h3>
       <p data-es="Instalaciones ubicadas estratégicamente entre los dos puentes internacionales más importantes de Texas, en Millenium Industrial Park."
-         data-en="Facilities strategically located between the two most important international bridges in Texas, at Millenium Industrial Park.">Instalaciones ubicadas estratégicamente entre los dos puentes internacionales más importantes de Texas, en Millenium Industrial Park.</p>
-      <details><summary data-es="+ Ver más" data-en="+ See more">+ Ver más</summary>
+         data-en="Facilities strategically located between the two most important international bridges in Texas, at Millenium Industrial Park."
+         data-ko="텍사스에서 가장 중요한 두 개의 국제 교량 사이에 전략적으로 위치하며, Millenium Industrial Park 내에 있습니다.">Instalaciones ubicadas estratégicamente entre los dos puentes internacionales más importantes de Texas, en Millenium Industrial Park.</p>
+      <details><summary data-es="+ Ver más" data-en="+ See more" data-ko="+ 더 보기">+ Ver más</summary>
       <ul class="svc-list">
         <li>Lever Group, LLC · Elyssen Logistics &amp; Engineering, LLC — 1641 World Trade Center Loop, Laredo, TX 78045</li>
-        <li data-es="Contamos con CCTV 24/7, con acceso remoto disponible para gerencia / cliente" data-en="24/7 CCTV, with remote access available for management / clients">Contamos con CCTV 24/7, con acceso remoto disponible para gerencia / cliente</li>
-        <li data-es="Superficie total: 6,500 m² / Bodega: 2,000 m²" data-en="Total area: 6,500 m² / Warehouse: 2,000 m²">Superficie total: 6,500 m² / Bodega: 2,000 m²</li>
-        <li data-es="Sistemas centralizados de seguridad" data-en="Centralized security systems">Sistemas centralizados de seguridad</li>
+        <li data-es="Contamos con CCTV 24/7, con acceso remoto disponible para gerencia / cliente" data-en="24/7 CCTV, with remote access available for management / clients" data-ko="연중무휴 24시간 CCTV 운영, 경영진 및 고객 원격 접속 가능">Contamos con CCTV 24/7, con acceso remoto disponible para gerencia / cliente</li>
+        <li data-es="Superficie total: 6,500 m² / Bodega: 2,000 m²" data-en="Total area: 6,500 m² / Warehouse: 2,000 m²" data-ko="총면적: 6,500 m² / 창고: 2,000 m²">Superficie total: 6,500 m² / Bodega: 2,000 m²</li>
+        <li data-es="Sistemas centralizados de seguridad" data-en="Centralized security systems" data-ko="중앙 집중식 보안 시스템">Sistemas centralizados de seguridad</li>
       </ul></details></div>
   </div>
 </div></section>
@@ -276,48 +291,54 @@
 <section id="nosotros" class="border-strip"><div class="wrap">
   <div class="border-flex">
     <div class="reveal">
-      <h2 data-es="Vivimos en la frontera" data-en="We live on the border">Vivimos en la frontera</h2>
+      <h2 data-es="Vivimos en la frontera" data-en="We live on the border" data-ko="국경이 우리의 현장입니다">Vivimos en la frontera</h2>
       <p class="sub" style="margin-bottom:14px" data-es="Somos dos empresas texanas de origen mexicano dedicadas a brindar soluciones integrales a la cadena de suministro: Lever Group y Elyssen Logistics & Engineering, LLC."
-         data-en="We are two Texas companies of Mexican origin dedicated to comprehensive supply-chain solutions: Lever Group and Elyssen Logistics & Engineering, LLC.">Somos dos empresas texanas de origen mexicano dedicadas a brindar soluciones integrales a la cadena de suministro: Lever Group y Elyssen Logistics &amp; Engineering, LLC.</p>
+         data-en="We are two Texas companies of Mexican origin dedicated to comprehensive supply-chain solutions: Lever Group and Elyssen Logistics & Engineering, LLC."
+         data-ko="공급망 종합 솔루션을 제공하는 멕시코계 텍사스 기업 두 곳, Lever Group과 Elyssen Logistics &amp; Engineering, LLC입니다.">Somos dos empresas texanas de origen mexicano dedicadas a brindar soluciones integrales a la cadena de suministro: Lever Group y Elyssen Logistics &amp; Engineering, LLC.</p>
       <p class="sub" style="margin-bottom:0" data-es="Nuestra base está en Laredo, Texas — frente a Nuevo Laredo — con oficinas y almacén propios. Gestionamos las operaciones con enfoque en la eficiencia, detectando y suprimiendo los procesos que no suman valor a la cadena de suministro."
-         data-en="Our base is in Laredo, Texas — across from Nuevo Laredo — with our own offices and warehouse. We manage operations focused on efficiency, detecting and removing processes that add no value to the supply chain.">Nuestra base está en Laredo, Texas — frente a Nuevo Laredo — con oficinas y almacén propios. Gestionamos las operaciones con enfoque en la eficiencia, detectando y suprimiendo los procesos que no suman valor a la cadena de suministro.</p>
+         data-en="Our base is in Laredo, Texas — across from Nuevo Laredo — with our own offices and warehouse. We manage operations focused on efficiency, detecting and removing processes that add no value to the supply chain."
+         data-ko="본사는 누에보라레도와 마주한 텍사스주 러레이도에 있으며, 자체 사무실과 창고를 갖추고 있습니다. 효율성을 중시하며 운영하고, 공급망에 가치를 더하지 못하는 프로세스를 찾아 제거합니다.">Nuestra base está en Laredo, Texas — frente a Nuevo Laredo — con oficinas y almacén propios. Gestionamos las operaciones con enfoque en la eficiencia, detectando y suprimiendo los procesos que no suman valor a la cadena de suministro.</p>
       <div class="logos-row">
         <span class="logo-chip dark"><img src="assets/logo.svg" alt="Lever Group, LLC"></span>
         <span class="logo-chip light"><img src="assets/elyssen-logo.jpg" alt="Elyssen Logistics &amp; Engineering, LLC"></span>
       </div>
+      <p class="elyssen-map"><a href="https://www.google.com/maps/search/?api=1&query=Elyssen+Logistics+%26+Engineering+LLC+Laredo+TX" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span data-es="Ver a Elyssen en Google Maps" data-en="See Elyssen on Google Maps" data-ko="Google 지도에서 Elyssen 보기">Ver a Elyssen en Google Maps</span></a></p>
     </div>
     <figure class="reveal"><img src="assets/bodega.jpg" alt="Oficinas y almacén de Lever Group en Laredo, Texas" loading="lazy"></figure>
   </div>
 </div></section>
 
 <section id="valores"><div class="wrap">
-  <h2 class="reveal" data-es="Nuestros valores" data-en="Our values">Nuestros valores</h2>
+  <h2 class="reveal" data-es="Nuestros valores" data-en="Our values" data-ko="우리의 가치">Nuestros valores</h2>
   <p class="sub reveal" data-es="Enfoque, responsabilidad, rapidez y trabajo en equipo — en todo lo que hacemos, siempre."
-     data-en="Focus, accountability, speed and teamwork — in everything we do, always.">Enfoque, responsabilidad, rapidez y trabajo en equipo — en todo lo que hacemos, siempre.</p>
+     data-en="Focus, accountability, speed and teamwork — in everything we do, always."
+     data-ko="집중, 책임, 신속, 팀워크 — 우리가 하는 모든 일에 항상 적용됩니다.">Enfoque, responsabilidad, rapidez y trabajo en equipo — en todo lo que hacemos, siempre.</p>
   <div class="values">
-    <div class="card reveal"><b data-es="Enfoque" data-en="Focus">Enfoque</b><p data-es="Solo lo que importa al cliente." data-en="Only what matters to the client.">Solo lo que importa al cliente.</p></div>
-    <div class="card reveal"><b data-es="Responsabilidad" data-en="Accountability">Responsabilidad</b><p data-es="En todo lo que hacemos, siempre." data-en="In everything we do, always.">En todo lo que hacemos, siempre.</p></div>
-    <div class="card reveal"><b data-es="Rapidez" data-en="Speed">Rapidez</b><p data-es="En cada tarea, sin invertir más tiempo del indispensable." data-en="In every task, without spending more time than necessary.">En cada tarea, sin invertir más tiempo del indispensable.</p></div>
-    <div class="card reveal"><b data-es="Trabajo en equipo" data-en="Teamwork">Trabajo en equipo</b><p data-es="La única vía posible de lograr nuestros objetivos y satisfacer al cliente." data-en="The only way to achieve our goals and satisfy the client.">La única vía posible de lograr nuestros objetivos y satisfacer al cliente.</p></div>
+    <div class="card reveal"><b data-es="Enfoque" data-en="Focus" data-ko="집중">Enfoque</b><p data-es="Solo lo que importa al cliente." data-en="Only what matters to the client." data-ko="고객에게 중요한 것만 다룹니다.">Solo lo que importa al cliente.</p></div>
+    <div class="card reveal"><b data-es="Responsabilidad" data-en="Accountability" data-ko="책임">Responsabilidad</b><p data-es="En todo lo que hacemos, siempre." data-en="In everything we do, always." data-ko="우리가 하는 모든 일에, 항상.">En todo lo que hacemos, siempre.</p></div>
+    <div class="card reveal"><b data-es="Rapidez" data-en="Speed" data-ko="신속">Rapidez</b><p data-es="En cada tarea, sin invertir más tiempo del indispensable." data-en="In every task, without spending more time than necessary." data-ko="모든 업무를 필요한 시간 이상 들이지 않고 처리합니다.">En cada tarea, sin invertir más tiempo del indispensable.</p></div>
+    <div class="card reveal"><b data-es="Trabajo en equipo" data-en="Teamwork" data-ko="팀워크">Trabajo en equipo</b><p data-es="La única vía posible de lograr nuestros objetivos y satisfacer al cliente." data-en="The only way to achieve our goals and satisfy the client." data-ko="목표를 달성하고 고객을 만족시키는 유일한 길입니다.">La única vía posible de lograr nuestros objetivos y satisfacer al cliente.</p></div>
   </div>
 </div></section>
 
 <section id="cobertura"><div class="wrap">
   <div class="coverage-flex">
     <div class="reveal">
-      <h2 data-es="Cobertura" data-en="Coverage">Cobertura</h2>
-      <p class="coverage-line" data-es="USA • CANADÁ • MÉXICO" data-en="USA • CANADA • MEXICO">USA • CANADÁ • MÉXICO</p>
+      <h2 data-es="Cobertura" data-en="Coverage" data-ko="서비스 지역">Cobertura</h2>
+      <p class="coverage-line" data-es="USA • CANADÁ • MÉXICO" data-en="USA • CANADA • MEXICO" data-ko="미국 • 캐나다 • 멕시코">USA • CANADÁ • MÉXICO</p>
       <p class="sub" style="margin-bottom:0" data-es="Oficinas y almacén en Laredo, Texas, en la frontera con México."
-         data-en="Offices and warehouse in Laredo, Texas, on the border with Mexico.">Oficinas y almacén en Laredo, Texas, en la frontera con México.</p>
+         data-en="Offices and warehouse in Laredo, Texas, on the border with Mexico."
+         data-ko="멕시코 국경에 위치한 텍사스주 러레이도에 사무실과 창고를 운영합니다.">Oficinas y almacén en Laredo, Texas, en la frontera con México.</p>
     </div>
-    <figure class="map-card reveal"><img src="assets/cobertura.jpg" alt="Mapa de cobertura: Estados Unidos, Canadá y México" loading="lazy"><figcaption data-es="Base en Laredo, Texas — cobertura en los tres países." data-en="Based in Laredo, Texas — coverage across all three countries.">Base en Laredo, Texas — cobertura en los tres países.</figcaption></figure>
+    <figure class="map-card reveal"><img src="assets/cobertura.jpg" alt="Mapa de cobertura: Estados Unidos, Canadá y México" loading="lazy"><figcaption data-es="Base en Laredo, Texas — cobertura en los tres países." data-en="Based in Laredo, Texas — coverage across all three countries." data-ko="텍사스주 러레이도 본사 — 3개국 전역 서비스">Base en Laredo, Texas — cobertura en los tres países.</figcaption></figure>
   </div>
 </div></section>
 
 <section id="clientes"><div class="wrap">
-  <h2 class="reveal" data-es="Clientes principales" data-en="Main clients">Clientes principales</h2>
+  <h2 class="reveal" data-es="Clientes principales" data-en="Main clients" data-ko="주요 고객사">Clientes principales</h2>
   <p class="sub reveal" data-es="Empresas que confían su carga a Lever Group."
-     data-en="Companies that trust Lever Group with their freight.">Empresas que confían su carga a Lever Group.</p>
+     data-en="Companies that trust Lever Group with their freight."
+     data-ko="Lever Group에 화물을 믿고 맡기는 기업들입니다.">Empresas que confían su carga a Lever Group.</p>
   <div class="clients-card reveal"><div class="clients-grid">
     <img src="assets/cliente-logo-01.jpg" alt="Woobo Tech Co., Ltd." loading="lazy">
     <img src="assets/cliente-logo-02.jpg" alt="LS Automotive" loading="lazy">
@@ -332,58 +353,78 @@
     <img src="assets/cliente-logo-11.jpg" alt="Hyundai Mobis" loading="lazy">
     <img src="assets/cliente-logo-12.jpg" alt="KIA" loading="lazy">
     <img src="assets/cliente-logo-13.jpg" alt="Hyundai Kefico" loading="lazy">
+    <img src="assets/cliente-logo-14.jpg" alt="MOVON Logistic Solutions" loading="lazy">
+    <img src="assets/cliente-logo-15.jpg" alt="Tesla" loading="lazy">
+    <img src="assets/cliente-logo-16.jpg" alt="Cliente Lever" loading="lazy">
+    <img src="assets/cliente-logo-17.jpg" alt="Vitro Automotive Glass" loading="lazy">
+    <img src="assets/cliente-logo-18.jpg" alt="TQL Total Quality Logistics" loading="lazy">
+    <img src="assets/cliente-logo-19.jpg" alt="Disproquima Life Science Products" loading="lazy">
   </div></div>
 </div></section>
 
 <section id="cotiza"><div class="wrap">
-  <h2 class="reveal" data-es="Cotiza con nosotros" data-en="Get a quote">Cotiza con nosotros</h2>
+  <h2 class="reveal" data-es="Cotiza con nosotros" data-en="Get a quote" data-ko="견적 문의하기">Cotiza con nosotros</h2>
   <p class="sub reveal" data-es="Déjanos tus datos y te contacta un asesor."
-     data-en="Leave your details and an advisor will contact you.">Déjanos tus datos y te contacta un asesor.</p>
-  <div id="graciasBanner" class="gracias" data-es="¡Gracias! Recibimos tu solicitud de cotización y te contactaremos muy pronto." data-en="Thank you! We received your quote request and will contact you very soon.">¡Gracias! Recibimos tu solicitud de cotización y te contactaremos muy pronto.</div>
+     data-en="Leave your details and an advisor will contact you."
+     data-ko="연락처를 남겨 주시면 담당자가 연락드리겠습니다.">Déjanos tus datos y te contacta un asesor.</p>
+  <div id="graciasBanner" class="gracias" data-es="¡Gracias! Recibimos tu solicitud de cotización y te contactaremos muy pronto." data-en="Thank you! We received your quote request and will contact you very soon." data-ko="감사합니다! 견적 요청이 접수되었으며, 빠른 시일 내에 연락드리겠습니다.">¡Gracias! Recibimos tu solicitud de cotización y te contactaremos muy pronto.</div>
   <div class="quote-flex">
     <form id="quoteForm" class="reveal" action="https://formsubmit.co/8a851f1f53ebcbd7fd62e1b09d97200f" method="post">
       <input type="hidden" name="_subject" value="Cotización — leverg.com">
       <input type="hidden" name="_template" value="table">
       <input type="hidden" name="_next" value="https://ebber11.github.io/leverg-website/?enviado=1#cotiza">
       <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-      <label><span data-es="Nombre *" data-en="Name *">Nombre *</span><input name="Nombre" required></label>
-      <label><span data-es="Empresa" data-en="Company">Empresa</span><input name="Empresa"></label>
-      <label><span data-es="Correo *" data-en="Email *">Correo *</span><input type="email" name="Correo" required></label>
-      <label><span data-es="Teléfono" data-en="Phone">Teléfono</span><input name="Telefono"></label>
-      <label><span data-es="¿Qué necesitas transportar o almacenar?" data-en="What do you need to ship or store?">¿Qué necesitas transportar o almacenar?</span><textarea name="Mensaje" rows="4"></textarea></label>
-      <button class="btn btn-primary" type="submit" data-es="Enviar cotización" data-en="Send quote request">Enviar cotización</button>
+      <label><span data-es="Nombre *" data-en="Name *" data-ko="이름 *">Nombre *</span><input name="Nombre" required></label>
+      <label><span data-es="Empresa" data-en="Company" data-ko="회사명">Empresa</span><input name="Empresa"></label>
+      <label><span data-es="Correo *" data-en="Email *" data-ko="이메일 *">Correo *</span><input type="email" name="Correo" required></label>
+      <label><span data-es="Teléfono" data-en="Phone" data-ko="전화번호">Teléfono</span><input name="Telefono"></label>
+      <label><span data-es="¿Qué necesitas transportar o almacenar?" data-en="What do you need to ship or store?" data-ko="운송 또는 보관이 필요한 화물이 무엇인가요?">¿Qué necesitas transportar o almacenar?</span><textarea name="Mensaje" rows="4"></textarea></label>
+      <button class="btn btn-primary" type="submit" data-es="Enviar cotización" data-en="Send quote request" data-ko="견적 요청 보내기">Enviar cotización</button>
     </form>
     <aside class="contact-panel reveal">
-      <h3 data-es="Contacto directo" data-en="Direct contact">Contacto directo</h3>
-      <div class="row"><b data-es="Cotizaciones" data-en="Quotes">Cotizaciones</b><br><a class="mail" href="mailto:maxine.fox@leverg.com">maxine.fox@leverg.com</a></div>
-      <div class="row"><b data-es="Equipo Lever" data-en="Lever team">Equipo Lever</b><br><a class="mail" href="mailto:ebber.rios@leverg.com">ebber.rios@leverg.com</a><br><a class="mail" href="mailto:ernesto.rios@leverg.com">ernesto.rios@leverg.com</a></div>
-      <div class="row"><b data-es="Teléfono" data-en="Phone">Teléfono</b><br><a class="mail" href="tel:+19562822318">+1 (956) 282-2318</a><br><a class="mail" href="tel:+19562204909">+1 (956) 220-4909</a></div>
-      <div class="row"><b data-es="Oficinas + Almacén" data-en="Offices + Warehouse">Oficinas + Almacén</b><br>1641 World Trade Center Loop,<br>Laredo, TX 78045</div>
+      <h3 data-es="Contacto directo" data-en="Direct contact" data-ko="직접 연락">Contacto directo</h3>
+      <div class="row"><b data-es="Cotizaciones" data-en="Quotes" data-ko="견적 문의">Cotizaciones</b><br><a class="mail" href="mailto:maxine.fox@leverg.com">maxine.fox@leverg.com</a></div>
+      <div class="row"><b data-es="Equipo Lever" data-en="Lever team" data-ko="Lever 팀">Equipo Lever</b><br><a class="mail" href="mailto:ebber.rios@leverg.com">ebber.rios@leverg.com</a><br><a class="mail" href="mailto:ernesto.rios@leverg.com">ernesto.rios@leverg.com</a></div>
+      <div class="row"><b data-es="Teléfono" data-en="Phone" data-ko="전화번호">Teléfono</b><br><a class="mail" href="tel:+19562822318">+1 (956) 282-2318</a><br><a class="mail" href="tel:+19562204909">+1 (956) 220-4909</a></div>
+      <div class="row"><b data-es="Oficinas + Almacén" data-en="Offices + Warehouse" data-ko="사무실 + 창고">Oficinas + Almacén</b><br>1641 World Trade Center Loop,<br>Laredo, TX 78045</div>
       <a class="btn btn-ghost" style="border-color:var(--line); justify-content:center" href="https://wa.me/19562822318" target="_blank" rel="noopener">WhatsApp</a>
-      <div class="row" data-es="Te respondemos el mismo día hábil." data-en="We reply the same business day.">Te respondemos el mismo día hábil.</div>
+      <div class="row" data-es="Te respondemos el mismo día hábil." data-en="We reply the same business day." data-ko="영업일 기준 당일 답변드립니다.">Te respondemos el mismo día hábil.</div>
     </aside>
   </div>
 </div></section>
 
 <footer><div class="wrap"><div class="footgrid">
-  <div><b>Lever Group, LLC</b><br><span data-es="Oficinas + Almacén" data-en="Offices + Warehouse">Oficinas + Almacén</span><br>1641 World Trade Center Loop,<br>Laredo, TX 78045</div>
-  <div><b data-es="Contacto" data-en="Contact">Contacto</b><br><a href="mailto:maxine.fox@leverg.com">maxine.fox@leverg.com</a><br><a href="mailto:ebber.rios@leverg.com">ebber.rios@leverg.com</a><br><a href="mailto:ernesto.rios@leverg.com">ernesto.rios@leverg.com</a></div>
-  <div><b data-es="Teléfono" data-en="Phone">Teléfono</b><br><a href="tel:+19562822318">+1 (956) 282-2318</a><br><a href="tel:+19562204909">+1 (956) 220-4909</a></div>
+  <div><b>Lever Group, LLC</b><br><span data-es="Oficinas + Almacén" data-en="Offices + Warehouse" data-ko="사무실 + 창고">Oficinas + Almacén</span><br>1641 World Trade Center Loop,<br>Laredo, TX 78045</div>
+  <div><b data-es="Contacto" data-en="Contact" data-ko="연락처">Contacto</b><br><a href="mailto:maxine.fox@leverg.com">maxine.fox@leverg.com</a><br><a href="mailto:ebber.rios@leverg.com">ebber.rios@leverg.com</a><br><a href="mailto:ernesto.rios@leverg.com">ernesto.rios@leverg.com</a></div>
+  <div><b data-es="Teléfono" data-en="Phone" data-ko="전화번호">Teléfono</b><br><a href="tel:+19562822318">+1 (956) 282-2318</a><br><a href="tel:+19562204909">+1 (956) 220-4909</a></div>
 </div>
-<p style="margin-top:24px">© Copyright Lever Group, LLC. <span data-es="Todos los derechos reservados." data-en="All rights reserved.">Todos los derechos reservados.</span></p>
+<p style="margin-top:24px">© Copyright Lever Group, LLC. <span data-es="Todos los derechos reservados." data-en="All rights reserved." data-ko="모든 권리 보유.">Todos los derechos reservados.</span></p>
 </div></footer>
 
 <script>
-  const btn = document.getElementById('langBtn');
-  const titles = { es: 'Lever Group, LLC | Soluciones de Logística', en: 'Lever Group, LLC | Logistics Solutions' };
-  let lang = 'es';
-  btn.addEventListener('click', () => {
-    lang = lang === 'es' ? 'en' : 'es';
+  const titles = { en: 'Lever Group, LLC | Logistics Solutions', es: 'Lever Group, LLC | Soluciones de Logística', ko: 'Lever Group, LLC | 물류 솔루션' };
+  const langBtns = document.querySelectorAll('[data-lang-btn]');
+  function setLang(lang) {
+    if (!titles[lang]) lang = 'en';
     document.documentElement.lang = lang;
     document.title = titles[lang];
-    btn.textContent = lang === 'es' ? 'EN' : 'ES';
-    document.querySelectorAll('[data-es]').forEach(el => { el.textContent = el.dataset[lang]; });
-  });
+    document.querySelectorAll('[data-es]').forEach(el => { const v = el.dataset[lang]; if (v) el.textContent = v; });
+    langBtns.forEach(b => b.classList.toggle('active', b.dataset.langBtn === lang));
+    try { localStorage.setItem('lever-lang', lang); } catch (e) {}
+  }
+  let initialLang = 'en';
+  try { initialLang = localStorage.getItem('lever-lang') || 'en'; } catch (e) {}
+  setLang(initialLang);
+  langBtns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.langBtn)));
+
+  // Laser logo video: respect reduced-motion preferences.
+  const laserVideo = document.getElementById('laserVideo');
+  if (laserVideo && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    laserVideo.removeAttribute('autoplay');
+    laserVideo.removeAttribute('loop');
+    laserVideo.setAttribute('controls', '');
+    laserVideo.pause();
+  }
 
   // Thank-you banner after a successful quote submission.
   if (new URLSearchParams(location.search).has('enviado')) {
